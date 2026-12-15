@@ -53,6 +53,20 @@ export HOST_BANNER_COLOR=truecolor   # or 256, 16, none
 
 `NO_COLOR=1` also turns color off.
 
+### Single color
+
+To draw the banner in one color instead of the rainbow, pass `-c` or `--color`
+with a color name (`red`, `orange`, `yellow`, `green`, `cyan`, `blue`,
+`purple`, `magenta`, `white`) or a hex value:
+
+```bash
+~/.local/bin/host-banner.sh --color blue
+~/.local/bin/host-banner.sh -c '#ff8800'
+```
+
+Hex colors are approximated in 256- and 16-color terminals. Run with `--help`
+for usage.
+
 ## Uninstall
 
 Remove the hook from your profile and delete `~/.local/bin/host-banner.sh`.
